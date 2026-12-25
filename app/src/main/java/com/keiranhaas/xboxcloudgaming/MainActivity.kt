@@ -124,6 +124,7 @@ class MainActivity : ComponentActivity() {
         }
         CookieManager.getInstance().setAcceptThirdPartyCookies(webView, true)
         ControllerRumble.install(webView)
+        StreamQuality.install(webView)
 
         webView.webViewClient = object : WebViewClient() {
             override fun shouldOverrideUrlLoading(view: WebView, request: WebResourceRequest): Boolean {
