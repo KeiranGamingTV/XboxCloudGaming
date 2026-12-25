@@ -1,0 +1,15 @@
+[versions]
+agp = "9.5.3"
+core = "1.20.0"
+activity = "1.13.1"
+splashscreen = "1.2.0"
+webkit = "1.15.0"
+
+[libraries]
+androidx-core = { group = "androidx.core", name = "core", version.ref = "core" }
+androidx-activity = { group = "androidx.activity", name = "activity", version.ref = "activity" }
+androidx-splashscreen = { group = "androidx.core", name = "core-splashscreen", version.ref = "splashscreen" }
+androidx-webkit = { group = "androidx.webkit", name = "webkit", version.ref = "webkit" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
